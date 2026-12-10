@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:15:42.081Z",
+  "generated_at": "2026-12-10T08:22:05.096Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -10,9 +10,9 @@
       "url": "https://www.deep-ml.com/problems/3",
       "path": "problems/0003-reshape-matrix",
       "first_solved_at": "2026-12-10T08:14:09.212Z",
-      "last_pushed_at": "2026-12-10T08:14:09.212Z",
+      "last_pushed_at": "2026-12-10T08:20:36.089Z",
       "language": "python",
-      "lines": 9
+      "lines": 17
     }
   }
 }
