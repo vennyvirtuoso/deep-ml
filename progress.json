@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:21:53.220Z",
+  "generated_at": "2026-12-11T04:21:47.410Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-10T21:20:24.562Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-12-11T04:20:18.400Z",
+      "last_pushed_at": "2026-12-11T04:20:18.400Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
