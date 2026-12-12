@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:31:27.424Z",
+  "generated_at": "2026-12-12T03:59:57.375Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -50,6 +50,19 @@
       "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
       "first_solved_at": "2026-12-11T04:20:18.400Z",
       "last_pushed_at": "2026-12-11T04:29:58.444Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:7": {
+      "kind": "problem",
+      "id": "7",
+      "title": "Matrix Transformation ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/7",
+      "path": "problems/0007-matrix-transformation",
+      "first_solved_at": "2026-12-12T03:58:27.623Z",
+      "last_pushed_at": "2026-12-12T03:58:27.623Z",
       "language": "python",
       "lines": 15
     }
